@@ -5,5 +5,3 @@ yellow
 white
 kishan
 shah
-blue
-pink
